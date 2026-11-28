@@ -1,0 +1,9 @@
+{
+  "name": "sovra-microcontrollers",
+  "version": "0.1.0",
+  "description": "Program ESP32, ESP8266, Arduino and other small boards plugged into this computer: set them up, build projects in Sovra's Code workspace, upload with one click and read what they say back. Anything that installs software or writes to a board asks you first.",
+  "homepage": "https://github.com/Sovra-AI/sovra-microcontrollers",
+  "repository": "https://github.com/Sovra-AI/sovra-microcontrollers",
+  "license": "MIT",
+  "keywords": ["sovra", "esp32", "esp8266", "arduino", "micropython", "microcontroller"]
+}

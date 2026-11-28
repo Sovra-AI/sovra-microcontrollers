@@ -1,0 +1,13 @@
+{
+  "name": "sovra-microcontrollers",
+  "owner": {
+    "name": "Sovra-AI"
+  },
+  "plugins": [
+    {
+      "name": "sovra-microcontrollers",
+      "source": "./",
+      "description": "Program ESP32, ESP8266, Arduino and other small boards plugged into this computer, with one-click upload."
+    }
+  ]
+}
