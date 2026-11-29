@@ -8,12 +8,7 @@ metadata:
 
 # Build something for a microcontroller
 
-The easiest way is Sovra's **Code** workspace: on the plugin card press **Code for my
-ESP32** or **Code for my Arduino**, or open **Code** and pick the board. Describe what you
-want, check the changes, then press **Deploy** to upload it and see its first output. Say
-this first, in one sentence, then help in chat if they'd rather stay here.
-
-When working in chat:
+Do the whole job here in chat, one approved command at a time:
 
 1. Confirm the board and port (see **Set up my small board** if it isn't set up).
 2. Look up the exact board's pinout on the web before choosing pins. Never assume pin

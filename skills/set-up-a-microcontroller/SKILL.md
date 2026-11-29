@@ -33,8 +33,8 @@ micropython.org's own pages, and say which page you used.
    `arduino-cli core install <vendor:arch>` for that board (for example `arduino:avr`).
    On Linux, if upload says permission denied, the user needs the `dialout` group; ask
    before adding them and explain they must sign out and in again.
-4. **Prove it with a blink**, then tell them they can press **Code for my board** on the
-   plugin card (or open **Code** and pick their board) to build something and **Deploy** it.
+4. **Prove it with a blink**, then tell them they can ask for anything else to run on it,
+   for example "read the temperature sensor on pin 4".
 
 ## Always finish with a plain message
 

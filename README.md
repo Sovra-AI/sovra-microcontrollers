@@ -17,8 +17,8 @@ plugged into your computer by USB: ESP32 and ESP8266 (with MicroPython), Arduino
 ## Use it
 
 1. In Sovra open **Plugins → Made by Sovra** and choose **Install** on *Small boards*.
-2. Press **Code for my ESP32** (or **Arduino**). Sovra opens **Code** with a project for it.
-3. Say what you want ("blink the light every second"), check the changes, press **Deploy**.
+2. Press **Build for my board** and say what you want, for example "blink the
+   light every second". Sovra writes it, uploads it and shows what the board prints.
 
 Anything that installs software or writes to a board shows a card first, and nothing
 runs until you allow it.
